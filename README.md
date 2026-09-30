@@ -31,7 +31,7 @@ lina analyze --doc "IO Za 2" --json            # JSON for LLM consumption
 lina analyze --doc PKZa11 --systems all        # every discovered system (conflicting ones run as separate branches)
 lina systems list | show ID | check            # inspect / validate systems
 lina corpus doc PKZa11 | find SA-SA-RA-ME | stats
-pytest                                         # ~70 tests; DB-dependent tests skip if the database is absent
+pytest                                         # ~80 tests; tests needing the database or the private module skip when those are absent
 ```
 
 Python API:
