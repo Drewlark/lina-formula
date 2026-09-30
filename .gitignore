@@ -17,3 +17,6 @@ build/
 dist/
 *.pyc
 .DS_Store
+
+# --- local-only tests that exercise the private module ---------------------------
+tests/test_private_*.py

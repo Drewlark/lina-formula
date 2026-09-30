@@ -7,14 +7,14 @@ fail=0
 
 # 1. these paths must be ignored (probe paths need not exist)
 for p in systems/private/anything/system.yaml systems/private/drew_vault/core/system.yaml \
-         lineara.db corpus.sqlite _data/lineara.db lina.local.toml; do
+         lineara.db corpus.sqlite _data/lineara.db lina.local.toml tests/test_private_local.py; do
   if ! git check-ignore -q "$p"; then
     echo "NOT IGNORED: $p"; fail=1
   fi
 done
 
 # 2. nothing private/DB-like may be tracked or staged
-bad=$(git ls-files --cached | grep -E '^systems/private/|\.(db|sqlite|sqlite3)$|^_data/|^lina\.local\.toml$' || true)
+bad=$(git ls-files --cached | grep -E '^systems/private/|\.(db|sqlite|sqlite3)$|^_data/|^lina\.local\.toml$|^tests/test_private_' || true)
 if [ -n "$bad" ]; then
   echo "TRACKED/STAGED (must not be committed):"; echo "$bad"; fail=1
 fi
