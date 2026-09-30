@@ -1,0 +1,19 @@
+# --- PRIVATE research module: never committed -------------------------------
+systems/private/
+# --- corpus databases: never committed --------------------------------------
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+_data/
+# --- machine-local configuration (DB path etc.) ------------------------------
+lina.local.toml
+# --- python / tooling ---------------------------------------------------------
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+*.pyc
+.DS_Store
