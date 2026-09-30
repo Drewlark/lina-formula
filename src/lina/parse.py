@@ -209,6 +209,8 @@ def build_items(tokens: list[Token]) -> list[dict]:
             # numerals alone (no logogram) are quantities: attach to previous item if any
             if tk.kind == "numeral" and items and items[-1]["type"] in ("commodity", "word"):
                 items[-1]["tokens"].extend(grp)
+            elif tk.kind == "numeral":
+                items.append({"type": "other", "tokens": grp})      # bare numerals: no commodity, no slot
             else:
                 items.append({"type": "commodity", "tokens": grp})
             i = j

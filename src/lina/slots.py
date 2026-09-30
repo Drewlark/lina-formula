@@ -253,9 +253,9 @@ def word_slots(template: ResolvedTemplate, items: list[dict], alignments: list[A
             out.setdefault(i, []).append({
                 "template": template.claim, "slot": key, "label": (sl or {}).get("label", key),
                 "category": (sl or {}).get("category"),
-                "score": round(d["score"], 2), "score_vs_best": round(d["score"] - top, 2),
+                "alignment_score": round(d["score"], 2), "score_vs_best": round(d["score"] - top, 2),
                 "best_alignment": d["best"], "orders": d["variants"],
                 "evidence": ev, "citation": cit, "citation_text": format_citation(cit),
             })
-        out[i].sort(key=lambda x: (not x["best_alignment"], -x["score"]))
+        out[i].sort(key=lambda x: (not x["best_alignment"], -x["alignment_score"]))
     return out

@@ -99,3 +99,15 @@ def test_cv_decomposition():
     assert (s.C, s.V) == ("", "I")
     s = make_sign("nwa")
     assert (s.C, s.V) == ("NW", "A")
+
+
+def test_bare_numerals_do_not_become_commodity_items():
+    toks, _ = parse_text("1 2 OLE 3")
+    items = build_items(toks)
+    assert [i["type"] for i in items] == ["other", "commodity"]
+
+
+def test_unknown_signs_are_warned(pub_registry):
+    from conftest import make_analyzer
+    res = make_analyzer(pub_registry, ["davis2013"]).analyze("xx-ta a-ta")
+    assert [w.code for w in res.warnings].count("UNKNOWN_SIGN") == 1

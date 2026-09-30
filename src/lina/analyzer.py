@@ -247,6 +247,11 @@ class Analyzer:
                                  "convention only; its phonetic value is undetermined, so it is treated as an opaque sign "
                                  "(no consonant/vowel content) throughout", "warn"))
         for t in tokens:
+            for sg in t.signs:
+                if sg.kind == "unknown":
+                    warnings.append(Warn("UNKNOWN_SIGN", f"sign {sg.name!r} in {t.key} is neither a CV syllabogram, a numbered "
+                                         f"sign (*NNN), nor a ligature: check the transliteration", "warn", t.index))
+        for t in tokens:
             if t.kind == "word" and t.has_lacuna:
                 warnings.append(Warn("LACUNA", f"word {t.key} contains a lacuna: affix and stem claims are partial",
                                      "info", t.index))
@@ -331,8 +336,8 @@ class Analyzer:
                 top = lst[0]
                 if top["best_alignment"] and top["slot"] in tpl.slots:
                     cur = best_slot_cat.get(tk.index)
-                    if cur is None or top["score"] > cur[0]:
-                        best_slot_cat[tk.index] = (top["score"], tpl.slots[top["slot"]].get("category"))
+                    if cur is None or top["alignment_score"] > cur[0]:
+                        best_slot_cat[tk.index] = (top["alignment_score"], tpl.slots[top["slot"]].get("category"))
         # ---- slot-category congruence: adjust candidate ranking ------------------------------------
         W = seg.weights
         for idx, (_, cat) in best_slot_cat.items():

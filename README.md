@@ -31,7 +31,7 @@ lina analyze --doc "IO Za 2" --json            # JSON for LLM consumption
 lina analyze --doc PKZa11 --systems all        # every discovered system (conflicting ones run as separate branches)
 lina systems list | show ID | check            # inspect / validate systems
 lina corpus doc PKZa11 | find SA-SA-RA-ME | stats
-pytest                                         # 64+ tests; DB / private-module tests skip if those are absent
+pytest                                         # ~70 tests; DB-dependent tests skip if the database is absent
 ```
 
 Python API:
@@ -90,7 +90,7 @@ slot, etc.). The unsegmented word is always listed. Without a database only tier
 **Sign-internal boundaries.** Linear A segments need not fall on sign boundaries. A spelling atom `T*`
 takes only the consonant of a CV sign and donates its vowel to the next morpheme, which spells it `^I`.
 So `a-na-ti-*301-wa-ja` is analysed `a- + na- + t- + i-*301 ...` with TI split (`part: C` / `part: V` in
-the JSON), and `KU-PA3-NU` / `KU-PA3-NA-TU` can be cut `kupan- + -u` / `kupan- + -atu`. A systems's
+the JSON), and `KU-PA3-NU` / `KU-PA3-NA-TU` can be cut `kupan- + -u` / `kupan- + -atu`. A system's
 *equivalences* add respellings to every enabled system's morphemes (e.g. word-final `ME` for `MA-I`
 /mai/; `*301` for `MA-WA`; `ja/a`, `wa/u` glides), each reported as `via_equivalence`.
 
