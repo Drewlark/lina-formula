@@ -1,0 +1,49 @@
+# Valério 2007 -- du-pu2-re 'master'; (j)a-di-ki-te-te-du-pu2-re 'to the master of Dikte'; -te 'from/of'.
+# Valério's article was not consulted directly: claims are cited via Thomas 2020 and Davis 2013.
+id: valerio2007
+name: "Valério 2007 - 'Diktaian Master' (as reported)"
+kind: published
+attribution:
+  authors: ["Valério, Miguel"]
+  year: 2007
+  work: "'Diktaian Master': A Minoan Predecessor of Diktaian Zeus in Linear A?"
+  venue: "Kadmos 46(1), 3-14"
+description: >
+  (j)a-di-ki-te-te-du-pu2-re read as an indirect object 'to the master of Dikte' / 'Diktaian
+  master' (du-pu2-re = 'master, lord'); the suffix -te/-ti 'from/of'. Valério later retreated
+  from the indirect-object reading (Valério 2015, JLR 13(4), 329-354, per Thomas 2020, p. 7).
+sources:
+  valerio2007: {authors: ["Valério, Miguel"], year: 2007, work: "'Diktaian Master': A Minoan Predecessor of Diktaian Zeus in Linear A?", venue: "Kadmos 46(1), 3-14"}
+  thomas2020: {authors: ["Thomas, Rose"], year: 2020, work: "Some reflections on morphology in the language of the Linear A libation formula", venue: "Kadmos 59(1/2)"}
+  davis2013: {authors: ["Davis, Brent"], year: 2013, work: "Syntax in Linear A: The Word-Order of the 'Libation Formula'", venue: "Kadmos 52(1)"}
+compatibility:
+  requires: []
+  extends: []
+  excludes: []
+morphemes:
+  - id: sfx_te_from
+    form: "-te/-ti"
+    position: suffix
+    category: nominal
+    spelling: ["TE|TI"]
+    gloss: "'from/of' (case ending)"
+    status: proposed
+    citation: {source: valerio2007, pages: "11", via: "Thomas 2020, p. 5", page_status: cited_via}
+lexemes:
+  - id: dikitute_dupure
+    form: "(j)a-di-ki-te-te-du-pu2-re"
+    spellings: [["(J)A", "DI", "KI", "TE", "TE", "DU", "PU2", "RE"], ["(J)A", "DI", "KI", "TE", "TE", "DU", "*314", "RE"]]
+    category: nominal
+    gloss: "indirect object 'to the master of Dikte' / 'Diktaian Master' (Diktaian Zeus's Minoan predecessor?)"
+    function: "Reported by Thomas (p. 7) with the note that Valério has since retreated from this view (Valério 2015); Davis (p. 42) adopts 'Diktaian lord' for the indirect-object slot."
+    status: retreated
+    citation: {source: valerio2007, pages: "3-14", via: "Thomas 2020, p. 7; Davis 2013, p. 42", page_status: cited_via, note: "whole article; specific page unverified"}
+    excludes:
+      - {claim: "finkelberg2001:a_di", reason: "Finkelberg segments the same string a-di + ki-te-te (verb + indefinite pronoun)", basis: modelling_choice, citation: {source: finkelberg2001, pages: "92-93"}}
+  - id: dupure_master
+    form: "du-pu2-re"
+    spellings: [["DU", "PU2", "RE"], ["DU", "*314", "RE"]]
+    category: nominal
+    gloss: "'master, lord' (vel sim.)"
+    status: retreated
+    citation: {source: valerio2007, page_status: unverified, via: "Davis 2013, p. 44; Thomas 2020, p. 8", note: "Thomas also treats it as a title/common noun (p. 8)"}

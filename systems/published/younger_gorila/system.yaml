@@ -1,0 +1,34 @@
+# Transliteration conventions (Younger's phonetic transcription of GORILA texts; GORILA sign numbers).
+id: younger_gorila
+name: "Younger / GORILA - transliteration and sign-numbering conventions"
+kind: published
+attribution:
+  authors: ["Younger, John G.", "Godart, Louis", "Olivier, Jean-Pierre"]
+  year: 2000
+  work: "Younger, Linear A Texts and Inscriptions in Phonetic Transcription (web resource, http://people.ku.edu/~jyounger/LinearA); Godart & Olivier, Recueil des inscriptions en linéaire A (GORILA) I-V, Études Crétoises 21, 1976-1985"
+  venue: "web resource; Études Crétoises 21.1-21.5"
+description: >
+  Conventions, not analyses. Signs are transliterated by their Linear B values and written in
+  upper case (a-ta-i-*301-wa-ja); undetermined signs are cited by number as *NNN; damaged signs
+  are dotted, lost signs bracketed; commodity signs (OLE, OLIV, VIN, GRA ...) are logograms. The
+  tool applies these conventions when parsing input and treats *NNN signs as opaque (no
+  consonant/vowel content).
+sources:
+  younger: {authors: ["Younger, John G."], year: 2000, work: "Linear A Texts and Inscriptions in Phonetic Transcription", venue: "http://people.ku.edu/~jyounger/LinearA"}
+  gorila: {authors: ["Godart, Louis", "Olivier, Jean-Pierre"], year: 1976, work: "Recueil des inscriptions en linéaire A (GORILA), vols. I-V", venue: "Études Crétoises 21"}
+compatibility:
+  requires: []
+  extends: []
+  excludes: []
+conventions:
+  logograms: [OLE, OLIV, VIN, GRA, FIC, CYP, AROM, VIR, OVIS, CAP, SUS, BOS, HIDE, TELA, LANA]
+  notes:
+    - {text: "Transliteration by Linear B values ('transcribing LA signs strictly by their LB values, while bearing in mind that the original pronunciation of some LA signs may only resemble it'): Duhoux's suggestion, followed by Davis.", citation: {source: gorila, pages: "n/a", page_status: "n/a", via: "Davis 2013, p. 38 n. 11", note: "convention adopted in the sources used here"}}
+    - {text: "Subscript numbers (PA3, RA2, PU2, TA2) distinguish variant signs of one syllabic value; *NNN cites an undetermined sign by its GORILA number; a dot under a letter marks an uncertain or damaged sign; [..] marks lost signs (page numbers for these conventions unverified).", citation: {source: younger, page_status: "n/a"}}
+reminders:
+  - id: numbered_signs_opaque
+    text: "*NNN signs (e.g. *301, *314, *325, *118) are cited by number because no phonetic value is agreed; the analyzer treats them as opaque signs. Value proposals for such signs live in individual systems and are never assumed here (*314 is read as a variant of PU2 in Davis 2013, 44 n. 46)."
+    severity: info
+    scope: word
+    when: {word_regex: "\\*\\d+"}
+    citation: {source: gorila, page_status: "n/a"}

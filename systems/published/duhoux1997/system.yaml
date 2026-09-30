@@ -1,0 +1,94 @@
+# Duhoux 1992 / 1997 -- prefix i- "to/in"; dedicant slot; reading of i-da- as Mt Ida.
+# Duhoux's own texts were NOT consulted for this file: every claim is cited as reported by
+# Thomas 2020 or Davis 2013 (page numbers are those of the reporting article, checked in its PDF).
+id: duhoux1997
+name: "Duhoux 1992/1997 - prefix i- 'to/in', dedicant slot, i-da- and Mt Ida (as reported)"
+kind: published
+attribution:
+  authors: ["Duhoux, Yves"]
+  year: 1997
+  work: "LA > B da-ma-te = Déméter? Sur la langue du linéaire A (Minos 29-30, 289-294); with Duhoux 1992, Variations morphosyntaxiques dans les textes votifs linéaires A (Cretan Studies 3, 65-88)"
+  venue: "Minos 29-30 (1994-1995); Cretan Studies 3"
+description: >
+  The prefix i- 'to/in' (i-da-ma-te ~ da-ma-te), the identification of the variable second
+  sequence of the libation formula as the dedicant's name, the reading of sequence 1 as
+  'gift, give', the observation that final -re is common in anthroponyms, and the reading of
+  i-da- as a reference to Mt Ida or its deity. All reported at second hand.
+sources:
+  duhoux1997: {authors: ["Duhoux, Yves"], year: 1997, work: "LA > B da-ma-te = Déméter? Sur la langue du linéaire A", venue: "Minos 29-30 (1994-1995), 289-294"}
+  duhoux1992: {authors: ["Duhoux, Yves"], year: 1992, work: "Variations morphosyntaxiques dans les textes votifs linéaires A", venue: "Cretan Studies 3, 65-88"}
+  thomas2020: {authors: ["Thomas, Rose"], year: 2020, work: "Some reflections on morphology in the language of the Linear A libation formula", venue: "Kadmos 59(1/2)"}
+  davis2013: {authors: ["Davis, Brent"], year: 2013, work: "Syntax in Linear A: The Word-Order of the 'Libation Formula'", venue: "Kadmos 52(1)"}
+compatibility:
+  requires: []
+  extends: []
+  excludes: []
+
+claims:
+  - id: dedicant_slot
+    statement: "The item that always differs between vessels (second sequence) is the name of the dedicant, hence very probably the subject of the sentence."
+    citation: {source: duhoux1992, pages: "80-81", via: "Thomas 2020, pp. 2-3; Davis 2013, p. 39 n. 20", page_status: cited_via}
+
+morphemes:
+  - id: pfx_i_to_in
+    form: "i-"
+    position: prefix
+    category: nominal
+    spellings:
+      - {signs: ["I"], context: [initial]}
+    gloss: "prefix 'to/in': i-da-ma-te (AR Zf 1, AR Zf 2/29) beside da-ma-te (KY Za 2)"
+    function: "Thomas accepts the prefix for i-da-ma-te but doubts it in ja-sa-sa-ra-me (pp. 5-7), and finds the 'to' meaning paradoxical beside -te 'from' in i-ku-pa3-na-tu-na-te (p. 11 n. 26); i- does not begin pa3-ni-wi (SY Za 4)."
+    status: proposed
+    examples: [{form: "i-da-ma-te", where: "AR Zf 1, AR Zf 2 (Thomas p. 5 says 'AR Zf 29'; her Appendix p. 18 lists AR Zf 2)"}, {form: "da-ma-te", where: "KY Za 2"}]
+    citation: {source: duhoux1997, pages: "291-293", via: "Thomas 2020, pp. 3 n. 5, 5", page_status: cited_via}
+  - id: i_a_fuses_to_ja
+    form: "i- (+ a-initial word: ja-)"
+    position: prefix
+    category: nominal
+    spellings:
+      - {signs: ["J*A"], context: [initial]}
+    carry_to_stem: true
+    gloss: "the ja-/a- alternation in ja-sa-sa-ra-me / a-sa-sa-ra-me as the prefix i- 'to/in' before an a-initial word (i + a > ja)"
+    function: "Reported by Thomas as 'another possibility' next to Owens's laryngeal; she argues against it (pp. 5-7). Whether Duhoux himself applies i- to the ja-/a- alternation is NOT verified here; the prefix i- itself is cited to Duhoux 1997, 291-293."
+    status: speculative
+    alt_group: i_prefix_forms
+    testable: true
+    citation: {source: thomas2020, pages: "3 n. 5", via: "Duhoux 1997, 291-293", page_status: cited_via}
+  - id: root_i301_give
+    form: "i-*301"
+    position: root
+    category: verbal
+    spelling: ["^I", "*301"]
+    gloss: "sequence 1 might mean 'gift, give' (vel sim.)"
+    status: tentative
+    testable: false
+    citation: {source: duhoux1992, pages: "80", via: "Davis 2013, p. 38 n. 15; Thomas 2020, p. 4", page_status: cited_via}
+  - id: sfx_re_anthroponym
+    form: "-re"
+    position: suffix
+    category: nominal
+    spelling: ["RE"]
+    gloss: "final -re appears to be common in Linear A anthroponyms"
+    status: observation
+    testable: false
+    citation: {source: duhoux1992, pages: "81", via: "Davis 2013, p. 39 n. 21", page_status: cited_via}
+
+lexemes:
+  - id: ida_mt_ida
+    form: "i-da- (Mt Ida)"
+    spellings: [["I", "DA", "A"], ["I", "DA", "MI"], ["I", "DA"]]
+    category: nominal
+    gloss: "sequences containing i-da- (KO Za 1 i-da-a, SY Za 1 i-da-mi, PK Za 18, IO Za 2, IO Za 11, PK Za 9) might all be references to Mt Ida or the deity ruling there"
+    function: "Davis's objection: the mountain's original name was Ϝίδα/Βίδα (Brown 1985, 130), so an initial consonant should be reflected; Davis prefers i-da-a as an object 'this thing'."
+    status: contested
+    excludes:
+      - {claim: "davis2013:idaa_object", reason: "Davis rejects the Mt Ida reading on the missing initial Ϝ-/Β- and offers 'this thing' instead", basis: author_stated, citation: {source: davis2013, pages: "45-46"}}
+      - {claim: "davis2013:i_da_object", reason: "same", basis: author_stated, citation: {source: davis2013, pages: "45-46"}}
+    citation: {source: duhoux1992, pages: "80", via: "Davis 2013, p. 45 n. 49", page_status: cited_via}
+  - id: da_ma_te
+    form: "da-ma-te / i-da-ma-te"
+    spellings: [["DA", "MA", "TE"], ["I", "DA", "MA", "TE"]]
+    category: nominal
+    gloss: "Linear A da-ma-te set beside Linear B da-ma-te; the title of Duhoux 1997 poses the equation with Demeter as a question ('da-ma-te = Déméter?')"
+    status: speculative
+    citation: {source: duhoux1997, pages: "289-294", page_status: unverified, note: "title only; the argument itself was not consulted"}

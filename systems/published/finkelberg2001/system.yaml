@@ -1,0 +1,169 @@
+# Finkelberg 2001 -- the formula as a chain of Anatolian-type particles; a-di 'to make'.
+# Printed pages of Drews (ed.), Greater Anatolia and the Indo-Hittite Language Family (JIES
+# Monograph 38), pp. 81-105; checked against the book PDF (printed page = PDF page - 16).
+id: finkelberg2001
+name: "Finkelberg 2001 - particle-chain reading (a-ta-i | *301-wa-ja), a-di 'to make'"
+kind: published
+attribution:
+  authors: ["Finkelberg, Margalit"]
+  year: 2001
+  work: "The Language of Linear A: Greek, Semitic, or Anatolian?"
+  venue: "in R. Drews (ed.), Greater Anatolia and the Indo-Hittite Language Family, JIES Monograph 38, 81-105"
+description: >
+  Divides the introductory formula BEFORE *301: a-ta-i-, ta-na-i-, ]a-na-ti- are words in -i
+  (dative/locative), and -*301-wa-ja / -*301-u-ti-nu / -*301-ti are chains of Anatolian-type
+  particles (conjunction *301; introductory wa/u; reflexive ti; accusative nu; dative/locative
+  ja). The predicate of the formula is a-di / ja-di 'makes' (Anatolian a(ja)-); ki-te-te / ki-tu
+  an indefinite pronoun. Concludes the language of Linear A is Lycian or a close relative. This
+  segmentation is structurally incompatible with Davis's and Thomas's root i-*301.
+sources:
+  finkelberg2001: {authors: ["Finkelberg, Margalit"], year: 2001, work: "The Language of Linear A: Greek, Semitic, or Anatolian?", venue: "in Drews (ed.), Greater Anatolia and the Indo-Hittite Language Family, 81-105"}
+  melchert2001: {authors: ["Melchert, H. Craig"], year: 2001, work: "Critical Response to the Last Four Papers", venue: "in Drews (ed.), Greater Anatolia and the Indo-Hittite Language Family, 229-235"}
+compatibility:
+  requires: []
+  extends: []
+  excludes:
+    - {scope: candidate, system: davis2013, reason: "different segmentation frame for sequence 1 (dative/locative noun + particle chain versus verb root i-*301 with prefixes/suffixes) and for a-di-ki-te-te; the systems may be enabled together but their readings of one word are never merged in a candidate", basis: modelling_choice, citation: {source: finkelberg2001, pages: "88-93"}}
+    - {scope: candidate, system: thomas2020, reason: "same: Finkelberg's cut falls between -i and *301, inside Thomas's root i-*301", basis: modelling_choice, citation: {source: finkelberg2001, pages: "88-89"}}
+
+conventions:
+  notes:
+    - {text: "Phonological profile of Minoan (Fig. 3): vowels a, u, i, e; no distinction between voiced and voiceless stops; this excludes Greek and Semitic (and Hurrian) and, because Luwian lacks e, Luwian; it leaves Hittite, Palaic, Lycian, Hattic and Sumerian (also Etruscan).", citation: {source: finkelberg2001, pages: "85-87"}}
+
+claims:
+  - id: split_before_301
+    statement: "The formula divides between -i and *301: a-ta-i-, ta-na-i-, ]a-na-ti- (first part) versus -*301-wa-ja, -*301-u-ti-nu, -*301-ti (second part, beginning with A 301). In ]a-na-ti- the i of the invariable -i-*301 is part of the sign TI."
+    excludes:
+      - {claim: "davis2013:root_i301", reason: "root i-*301 straddles the boundary Finkelberg places between -i and *301", basis: modelling_choice, citation: {source: finkelberg2001, pages: "88-89"}}
+      - {claim: "thomas2020:root_i301", reason: "same", basis: modelling_choice, citation: {source: finkelberg2001, pages: "88-89"}}
+      - {claim: "davis2013:vso", reason: "Finkelberg reads the formula's predicate as a-di (later in the text), not sequence 1; sequence 1 is a dative/locative noun plus a particle chain, not a verb", basis: modelling_choice, citation: {source: finkelberg2001, pages: "89-93"}}
+    citation: {source: finkelberg2001, pages: "88-89"}
+  - id: chain_after_first_unit
+    statement: "In Minoan the introductory particles follow the first semantic unit of the sentence that opens the discourse; widely paralleled in Lycian (ebeñnê kupâ me ne ... ) and in the Keftiu papyrus opening santi kapupi waja."
+    citation: {source: finkelberg2001, pages: "90-91"}
+  - id: lycian_14_points
+    statement: "A 14-point morphological profile of Minoan matches Lycian on all points (Hittite disagrees on 7, Palaic on at least 3, Luwian on 2, Lydian on at least 8)."
+    citation: {source: finkelberg2001, pages: "95-97"}
+
+morphemes:
+  - id: dat_loc_i
+    form: "-i (dative/locative)"
+    position: suffix
+    category: nominal
+    spelling: ["^I"]
+    word_regex: "(^|-)T?I-\\*301"
+    gloss: "dative/locative case ending -i of a-ta-i-, ta-na-i-, ]a-na-ti- (the only Anatolian ending that fits): 'to/in ata-'; the word names either the libation vessels or the deities, if dative, or the places of consecration, if locative"
+    status: proposed
+    testable: false
+    citation: {source: finkelberg2001, pages: "89, 91"}
+  - id: conj_301
+    form: "*301 (conjunction)"
+    position: enclitic
+    category: particle
+    spelling: ["*301"]
+    gloss: "introductory conjunction 'and/but' opening the particle chain (cf. Luwian -ha/-ma/-pa; Hittite -a/-ya); A 301 has no Linear B equivalent"
+    status: proposed
+    testable: false
+    citation: {source: finkelberg2001, pages: "89-90"}
+  - id: wa_particle
+    form: "-wa-/-u- (particle)"
+    position: enclitic
+    category: particle
+    spelling: ["WA|U"]
+    after: [conj_301]
+    gloss: "particle -wa- (Anatolian particle of quoted speech), functioning here as an introductory particle, as in Hieroglyphic Luwian"
+    status: proposed
+    testable: false
+    citation: {source: finkelberg2001, pages: "90"}
+  - id: ti_reflexive
+    form: "-ti- (reflexive)"
+    position: enclitic
+    category: particle
+    spelling: ["TI"]
+    after: [conj_301, wa_particle]
+    gloss: "reflexive pronoun -ti- (Palaic, Luwian, Lycian; Hittite -za-)"
+    status: proposed
+    testable: false
+    citation: {source: finkelberg2001, pages: "90"}
+  - id: nu_acc
+    form: "-nu (accusative)"
+    position: enclitic
+    category: particle
+    spelling: ["NU"]
+    after: [ti_reflexive, wa_particle, conj_301]
+    gloss: "accusative of the 3rd person enclitic pronoun (Anatolian -n-); cf. Luwian -wa-ti-(a)n-"
+    status: proposed
+    testable: false
+    citation: {source: finkelberg2001, pages: "90"}
+  - id: ja_dat_loc
+    form: "-ja (dative/locative pronoun)"
+    position: enclitic
+    category: particle
+    spelling: ["JA"]
+    after: [wa_particle, conj_301]
+    gloss: "dative (or locative) of the 3rd person enclitic pronoun, as in Lycian (i)je: 'to/in it, to him, here'"
+    status: proposed
+    testable: false
+    citation: {source: finkelberg2001, pages: "90-91"}
+  - id: a_di
+    form: "a-di / ja-di"
+    position: root
+    category: verbal
+    spellings: [["(J)A", "DI"]]
+    gloss: "3rd person present/future of the Anatolian verb a(ja)- 'to make' (Cuneiform Luwian ati, Hieroglyphic Luwian á-ja-ti-i, Lycian adi/edi); ja-di > je-di"
+    function: "In PK Za 11, PK Za 12 (a-di ki-te-te) and IO Za 2 (ja-di ki-tu ja-sa-sa-ra-me) the predicate of a conditional: 'if one makes anything to/in ata-...'."
+    status: proposed
+    testable: false
+    citation: {source: finkelberg2001, pages: "92-94"}
+    excludes:
+      - {claim: "davis2013:dikitute_dupure", reason: "the string a-di-ki-te-te is read as a-di + ki-te-te (verb + pronoun) here, but as '(to the) Diktaian ...' in Davis/Valério", basis: modelling_choice, citation: {source: finkelberg2001, pages: "92-93"}}
+      - {claim: "davis2013:jadikitu_anthroponym", reason: "ja-di-ki-tu is ja-di + ki-tu here, but an anthroponym from the oronym Dikte in Davis", basis: modelling_choice, citation: {source: finkelberg2001, pages: "92-93"}}
+      - {claim: "davis2013:pfx_ja_a_proper_noun", reason: "ja-/a- is the verb stem here, not a prefix on a proper noun", basis: modelling_choice, citation: {source: finkelberg2001, pages: "92-93"}}
+  - id: ki_te_te
+    form: "ki-te-te / ki-tu"
+    position: suffix
+    category: particle
+    spellings: [["KI", "TE", "TE"], ["KI", "TU"]]
+    after: [a_di]
+    gloss: "nominative-accusative singular neuter of the indefinite pronoun (stem ki- < *kʷi-; cf. Hitt./Pal. kuis, kuit): 'anything'; the second -te is a particle turning the relative into an indefinite (no direct Anatolian parallel)"
+    status: proposed
+    testable: false
+    citation: {source: finkelberg2001, pages: "92"}
+
+lexemes:
+  - id: a_du
+    form: "a-du"
+    spellings: [["A", "DU"]]
+    category: verbal
+    gloss: "heading of Hagia Triada tablets: 3rd person imperative of a(ja)- 'to make' (cf. Cuneiform Luwian a-a-du), 'let him do'; identification credited to Uchitel"
+    status: proposed
+    citation: {source: finkelberg2001, pages: "93", via: "Uchitel", page_status: cited_via}
+  - id: je_di
+    form: "je-di"
+    spellings: [["JE", "DI"]]
+    category: verbal
+    gloss: "heading (HT): 3rd person sg./pl. present/future of a(ja)-, 'they do/are doing' (Uchitel and Finkelberg 1995)"
+    status: proposed
+    citation: {source: finkelberg2001, pages: "93"}
+  - id: a_da
+    form: "a-da"
+    spellings: [["A", "DA"]]
+    category: verbal
+    gloss: "heading (Tylissos tablet TY 3a): 3rd person preterite of a(ja)- 'to make' (cf. Luwian a-a-ta)"
+    status: proposed
+    citation: {source: finkelberg2001, pages: "93-94"}
+  - id: a_ra_u_da
+    form: "a-ra-u-da"
+    spellings: [["A", "RA", "U", "DA"]]
+    category: verbal
+    gloss: "heading of Khania tablet KH 5: 3rd person preterite of the stem arawa- 'free' (he released), parallel to Linear B e-re-u-te-ro-se (Uchitel)"
+    status: proposed
+    citation: {source: finkelberg2001, pages: "94", via: "Uchitel", page_status: cited_via}
+
+reminders:
+  - id: melchert_caution
+    text: "Finkelberg's particle-chain segmentation is contested: it cannot be combined with the root i-*301 of Davis/Thomas (different cut). In the same volume Melchert calls her method sound and her analysis promising but finds (i) the matching eclectic across Anatolian languages, (ii) the Minoan-Lycian e correspondence unproven (the two specific equations -ija, -t/da show a, like Luvian), (iii) no Anatolian text opening with a prohibitive conditional, and above all (iv) that Anatolian particle chains are anaphoric and typically do not appear in the first sentence of a text."
+    severity: warn
+    scope: text
+    when: {word_regex: "(^|-)(I|TI)-\\*301(-|$)"}
+    citation: {source: melchert2001, pages: "230-231"}

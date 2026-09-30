@@ -1,0 +1,45 @@
+# Steele & Meissner 2017 -- ja/a and wa/u alternations in Linear A (p. 103, as cited by Thomas 2020).
+id: steele_meissner2017
+name: "Steele & Meissner 2017 - ja/a and wa/u alternations"
+kind: published
+attribution:
+  authors: ["Steele, Philippa", "Meissner, Torsten"]
+  year: 2017
+  work: "From Linear B to Linear A: The Problem of the Backward Projection of Sound Values"
+  venue: "in P. M. Steele (ed.), Understanding Relations Between Scripts: The Aegean Writing Systems, Oxford, 93-111"
+description: >
+  Cited (p. 103) for the alternations ja-/a- and wa-/u- in Linear A. The tool treats both as
+  spelling equivalences (glides are optional): a spelling with WA also matches U, and a
+  word-initial spelling with JA also matches A (and vice versa). The chapter's general subject is
+  the problem of projecting Linear B sound values back onto Linear A.
+sources:
+  steele_meissner2017: {authors: ["Steele, Philippa", "Meissner, Torsten"], year: 2017, work: "From Linear B to Linear A: The Problem of the Backward Projection of Sound Values", venue: "Understanding Relations Between Scripts, Oxford, 93-111"}
+  thomas2020: {authors: ["Thomas, Rose"], year: 2020, work: "Some reflections on morphology in the language of the Linear A libation formula", venue: "Kadmos 59(1/2)"}
+compatibility:
+  requires: []
+  extends: []
+  excludes: []
+conventions:
+  equivalences:
+    - id: glide_ja_a
+      a: ["JA"]
+      b: ["A"]
+      kind: respelling
+      direction: both
+      context: [initial_only]
+      note: "word-initial ja-/a-"
+      citation: {source: steele_meissner2017, pages: "103", via: "Thomas 2020, p. 3", page_status: cited_via}
+    - id: glide_wa_u
+      a: ["WA"]
+      b: ["U"]
+      kind: respelling
+      direction: both
+      note: "wa/u (e.g. qe-ra2-u ~ qa-ra2-wa)"
+      citation: {source: steele_meissner2017, pages: "103", via: "Thomas 2020, p. 3 and n. 5", page_status: cited_via}
+reminders:
+  - id: glides_optional
+    text: "Glides are optional in the spelling: ja-/a- and wa-/u- alternate in Linear A (Steele & Meissner 2017, 103), so a ja-/a- or wa-/u- difference between two forms is not by itself a lexical or morphological difference. The sign values themselves are projected from Linear B (the subject of the chapter)."
+    severity: info
+    scope: word
+    when: {word_regex: "^J?A-|(^|-)(WA|U)(-|$)"}
+    citation: {source: steele_meissner2017, pages: "103", via: "Thomas 2020, p. 3", page_status: cited_via}

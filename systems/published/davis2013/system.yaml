@@ -1,0 +1,286 @@
+# Davis 2013 -- word order (VSO) of the Linear A libation formula.
+# Page numbers are the printed pages of Kadmos 52(1) (35-52); every citation below was
+# checked against the article PDF (text layer + page images for pp. 40, 42-46).
+id: davis2013
+name: "Davis 2013 - VSO syntax and slot frame of the libation formula"
+kind: published
+attribution:
+  authors: ["Davis, Brent"]
+  year: 2013
+  work: "Syntax in Linear A: The Word-Order of the 'Libation Formula'"
+  venue: "Kadmos 52(1), 35-52"
+  doi: "10.1515/kadmos-2013-0003"
+description: >
+  Argues from ~30 libation vessels that the formula is verb-initial (VSO): sequence 1 is a
+  verb with a root i-*301 and variable prefixed/suffixed elements; sequence 2 is the
+  dedicant; sequence 3 the object; sequences 4-6 a dependent clause. Contributes the slot
+  template, alternative orders (VOS, OVS), and readings of i-da- as object.
+sources:
+  davis2013: {authors: ["Davis, Brent"], year: 2013, work: "Syntax in Linear A: The Word-Order of the 'Libation Formula'", venue: "Kadmos 52(1)"}
+compatibility:
+  requires: []
+  extends: []
+  excludes: []
+conventions:
+  logograms: [OLIV, OLE, VIN]
+  equivalences:
+    - id: star314_is_pu2
+      a: ["*314"]
+      b: ["PU2"]
+      kind: sign_value
+      direction: both
+      note: "*314 treated as an orthographic variant of PU2 (so DU-*314-RE = DU-PU2-RE)."
+      citation: {source: davis2013, pages: "44 n. 46", via: "Facchetti 1999, 132", page_status: cited_via}
+  notes:
+    - {text: "Signs are transcribed strictly by their Linear B values (Duhoux's suggestion), while allowing that the original pronunciation may only resemble it.", citation: {source: davis2013, pages: "38 n. 11"}}
+    - {text: "Palaima's advice: speak of 'sequences', not 'words' (word division is uncertain).", citation: {source: davis2013, pages: "35 n. 1"}}
+
+claims:
+  - id: vso
+    statement: "The libation formula displays verb-initial order, probably VSO (V = seq. 1, S = seq. 2 dedicant, O = seq. 3); Davis stops short of asserting that Minoan as a whole is VSO."
+    citation: {source: davis2013, pages: "38-39, 49"}
+  - id: dependent_clause
+    statement: "Sequences 4-6 (u-na-ka-na-si i-pi-na-ma si-ru-te) form a dependent clause: they never occur alone."
+    citation: {source: davis2013, pages: "38"}
+  - id: adjective_follows_noun
+    statement: "Descriptive adjectives ordinarily follow their nouns (si-ru-te modifies i-pi-na-ma); 'Diktaian lord' is an exception to be expected under Greenberg's universal."
+    citation: {source: davis2013, pages: "41-42"}
+  - id: i_da_object
+    statement: "i-da-a (and i-da-mi ...) may be the OBJECT, a very general term such as 'this thing', standing in place of (j)a-sa-sa-ra-me, with which it never co-occurs; i-da- in second position would then mean VOS."
+    excludes:
+      - {claim: "davis2013:i_da_genitive", reason: "Davis offers these as alternatives for KO Za 1 i-da-a (indirect-object genitive 'of Ida' vs object 'this thing')", basis: author_stated, citation: {source: davis2013, pages: "45-46"}}
+    citation: {source: davis2013, pages: "45-46"}
+  - id: i_da_genitive
+    statement: "i-da-a on KO Za 1 could be a genitive 'of Ida', part of the indirect object (Duhoux's Mt Ida reading), but Davis notes the serious problem that the mountain's original name was Ϝίδα/Βίδα, so an initial consonant would be expected."
+    citation: {source: davis2013, pages: "45"}
+  - id: pk_za12_vos
+    statement: "PK Za 12 (and probably PK Za 8) shows V (I) O S: the commonest alternative order in VSO languages."
+    citation: {source: davis2013, pages: "43"}
+  - id: zazb3_ovs
+    statement: "ZA Zb 3 shows O (I) V S (object fronted for emphasis): OVS."
+    citation: {source: davis2013, pages: "47-49"}
+
+morphemes:
+  - id: root_i301
+    form: "i-*301"
+    position: root
+    category: verbal
+    spelling: ["^I", "*301"]
+    gloss: "verb root of sequence 1; meaning conjectural 'gives' (vel sim.)"
+    function: "Central invariant 'root' to which variable prefixed and suffixed elements attach (type of morphology known from polysynthetic verbs, e.g. Nahuatl, Hattic)."
+    status: proposed
+    examples: [{form: "a-ta-i-*301-wa-ja", where: "IO Za 2, KO Za 1, TL Za 1 ..."}]
+    citation: {source: davis2013, pages: "38-39, 41"}
+    notes: "Ligature i+*301 on nodule HT Wa 1022 (p. 38 n. 16)."
+  - id: pfx_ja_a_proper_noun
+    form: "(j)a- (on a proper noun)"
+    position: prefix
+    category: nominal
+    spellings:
+      - {signs: ["(J)A"], context: [initial]}
+    gloss: "prefix on the proper noun in (j)a-di-ki-te-te 'Diktaian (vel sim.)': ja- on PK Za 8 and 15, a- on PK Za 11 and 12"
+    function: "Davis reconstructs the name by analogy 'under the default assumption that the LA sequence contains no unwritten sounds'."
+    status: tentative
+    testable: true
+    citation: {source: davis2013, pages: "40 n. 29"}
+  - id: sfx_e_variant_of_ja
+    form: "-e (variant of -ja)"
+    position: suffix
+    category: verbal
+    spelling: ["E"]
+    gloss: "on PK Za 11 (a-ta-i-*301-wa-e): more likely a simple orthographic variant of the usual ending -ja than a plural marker"
+    function: "Davis first read -e as a possible plural marker (two dedicants, p. 42); on p. 43 he prefers an orthographic variant of -ja (PK Za 8 has room for only one dedicant)."
+    status: tentative
+    testable: false
+    citation: {source: davis2013, pages: "42-43"}
+  - id: sfx_re_anthroponym
+    form: "-re (common in anthroponyms)"
+    position: suffix
+    category: nominal
+    spelling: ["RE"]
+    gloss: "final -re is common in Linear A anthroponyms (Duhoux 1992, 81); some -re sequences have masculine counterparts in Linear B"
+    function: "Observation about distribution, not a morphological analysis (gender of -re unknown, p. 44 n. 45)."
+    status: observation
+    testable: false
+    citation: {source: davis2013, pages: "39 n. 21, 44 n. 45", via: "Duhoux 1992, 81", page_status: cited_via}
+
+lexemes:
+  - id: jasasarame_offering
+    form: "(j)a-sa-sa-ra-me"
+    spellings: [["(J)A", "SA", "SA", "RA", "ME"], ["(J)A", "SA", "SA", "RA", "MA", "NA"]]
+    category: nominal
+    gloss: "object (O) of the main clause: perhaps a generic term for the offering itself ('offering', 'sacred', 'dedication'), rather than a divine name"
+    function: "Occurs alone on the conical cup PK Za 4; stands where OLIV stands on SY Za 2."
+    status: proposed
+    citation: {source: davis2013, pages: "40"}
+  - id: idaa_object
+    form: "i-da-a / i-da-mi / i-da"
+    spellings: [["I", "DA", "A"], ["I", "DA", "MI"], ["I", "DA"]]
+    category: nominal
+    gloss: "'this thing' (vel sim.): object in place of (j)a-sa-sa-ra-me"
+    status: tentative
+    excludes: ["davis2013:i_da_genitive"]
+    citation: {source: davis2013, pages: "45-46"}
+  - id: unakanasi_requesting
+    form: "u-na-ka-na-si"
+    spellings: [["U", "NA", "KA", "NA", "SI"]]
+    category: verbal
+    gloss: "'requesting' (vel sim.): verb of the dependent clause (V2)"
+    status: tentative
+    citation: {source: davis2013, pages: "41"}
+  - id: ipinama_favor
+    form: "i-pi-na-ma"
+    spellings: [["I", "PI", "NA", "MA"], ["I", "PI", "NA", "MI", "NA"]]
+    category: nominal
+    gloss: "'(a) favor' (vel sim.): object of the dependent clause; -mi-na form read as plural on PK Za 11"
+    status: tentative
+    citation: {source: davis2013, pages: "41-42"}
+  - id: sirute_divine
+    form: "si-ru-te"
+    spellings: [["SI", "RU", "TE"], ["SI", "RU", "DU"]]
+    category: adjectival
+    gloss: "'divine' (vel sim.): adjective following i-pi-na-ma"
+    status: tentative
+    citation: {source: davis2013, pages: "41-42"}
+  - id: dikitute_dupure
+    form: "(j)a-di-ki-te-te-(du-pu2-)re"
+    spellings: [["(J)A", "DI", "KI", "TE", "TE"], ["(J)A", "DI", "KI", "TE", "TE", "DU", "PU2", "RE"], ["(J)A", "DI", "KI", "TE", "TE", "DU", "*314", "RE"]]
+    category: nominal
+    gloss: "'(to the) Diktaian lord' (vel sim.): indirect object (I), after Valério 2007 -- oronym Dikte as adjective + du-pu2-re 'lord'"
+    function: "Written without word-divider on PK Za 11, perhaps a compound; the modifier precedes its noun (exception to adjective-follows-noun)."
+    status: proposed
+    citation: {source: davis2013, pages: "42-43", via: "Valério 2007", page_status: cited_via}
+  - id: dupure_lord
+    form: "du-pu2-re"
+    spellings: [["DU", "PU2", "RE"], ["DU", "*314", "RE"]]
+    category: nominal
+    gloss: "'lord' / 'Powerful One' (vel sim.), read as a reference to the deity; gender-neutral in Davis's rendering"
+    status: tentative
+    citation: {source: davis2013, pages: "44 and n. 45", via: "Valério 2007", page_status: cited_via}
+  - id: jadikitu_anthroponym
+    form: "ja-di-ki-tu"
+    spellings: [["JA", "DI", "KI", "TU"]]
+    category: nominal
+    gloss: "dedicant (S) on IO Za 2: an anthroponym from the same root as the oronym in (j)a-di-ki-te-te (cf. LB di-ko-to ~ di-ka-ta)"
+    function: "Davis compares stop-stop cluster spelling: LA di-k(i)-tu [ðiktu-] vs LB di-k(o)-to [dikto-]."
+    status: proposed
+    citation: {source: davis2013, pages: "46-47"}
+  - id: jasumatu_dedicant
+    form: "ja-su-ma-tu"
+    spellings: [["JA", "SU", "MA", "TU"]]
+    category: nominal
+    gloss: "dedicant (S) on SY Za 2; if the final sign of the sequence is OLIV (not RE) the name is ja-su-ma-tu, comparable to LB a-sa-ma-to (PY Sa 761)"
+    status: proposed
+    citation: {source: davis2013, pages: "39-40 and n. 29"}
+  - id: turusa_dedicant
+    form: "tu-ru-sa"
+    spellings: [["TU", "RU", "SA"]]
+    category: nominal
+    gloss: "hapax read as the name of the dedicant (S) on KO Za 1"
+    status: proposed
+    citation: {source: davis2013, pages: "44"}
+  - id: osuqare_dedicant
+    form: "o-su-qa-re"
+    spellings: [["O", "SU", "QA", "RE"]]
+    category: nominal
+    gloss: "dedicant (S) on TL Za 1 (sequence 2 is almost always a hapax and taken as the dedicant's name)"
+    status: proposed
+    citation: {source: davis2013, pages: "38-39"}
+
+reminders:
+  - id: sequences_not_words
+    text: "Word division in Linear A is uncertain: Palaima suggests speaking of 'sequences' rather than 'words'; sequence boundaries (and the absence of a divider between a word and a logogram) are evidence, not proof."
+    severity: info
+    scope: text
+    when: {always: true}
+    citation: {source: davis2013, pages: "35 n. 1"}
+  - id: oliv_vs_re
+    text: "The final sign of sequence 2 on SY Za 2 closely resembles both OLIV and the syllabogram RE (as does RE on KO Za 1): JA-SU-MA-TU-OLIV / ja-su-ma-tu-re are alternative readings, and the latter has a bearing on the slot (dedicant vs dedicant + object)."
+    severity: warn
+    scope: word
+    when: {word_regex: "^JA-SU-MA-TU$"}
+    citation: {source: davis2013, pages: "39-40"}
+  - id: ida_initial_consonant
+    text: "i-da- has often been tied to Mt Ida, but the mountain's original name was Ϝίδα/Βίδα (Brown 1985, 130), so an initial consonant would be expected in Linear A; Davis therefore also considers i-da-a an object ('this thing'). Later knowledge may be influencing the interpretation."
+    severity: info
+    scope: word
+    when: {word_regex: "^I-DA(-|$)"}
+    citation: {source: davis2013, pages: "45 and n. 51"}
+
+slot_templates:
+  - id: libation_formula
+    name: "Libation formula frame (Davis 2013)"
+    citation: {source: davis2013, pages: "38-49"}
+    note: "V = seq. 1, S = seq. 2 (dedicant), O = seq. 3; dependent clause V2 O2 Mod = seq. 4-6; optional indirect object I."
+    slots:
+      - id: V
+        label: "verb (seq. 1)"
+        category: verbal
+        optional: true
+        anchors:
+          - {regex: "(^|-)(I|TI)-\\*301(-|$)", weight: 3.0}
+        citation: {source: davis2013, pages: "38-39"}
+      - id: I
+        label: "indirect object ('to the Diktaian lord')"
+        category: nominal
+        optional: true
+        accepts_unknown: true
+        anchors:
+          - {regex: "^(J?A)-DI-KI-TE", weight: 3.0}
+          - {regex: "(^|-)DU-(PU2|\\*314)-RE$", weight: 3.0}
+          - {lexeme: "davis2013:dikitute_dupure", weight: 3.0}
+        citation: {source: davis2013, pages: "42-44"}
+      - id: S
+        label: "subject = dedicant (seq. 2)"
+        category: nominal
+        optional: true
+        repeatable: true
+        accepts_unknown: true
+        anchors:
+          - {lexeme: "davis2013:jadikitu_anthroponym", weight: 2.5}
+          - {lexeme: "davis2013:jasumatu_dedicant", weight: 2.5}
+          - {lexeme: "davis2013:turusa_dedicant", weight: 2.5}
+          - {lexeme: "davis2013:osuqare_dedicant", weight: 2.5}
+        citation: {source: davis2013, pages: "39, 49"}
+      - id: O
+        label: "object (seq. 3)"
+        category: nominal
+        optional: true
+        anchors:
+          - {regex: "^(J?A)-SA-SA-RA", weight: 3.0}
+          - {regex: "^I-DA(-A|-MI)?$", weight: 3.0}
+          - {regex: "^PA3-NI-WI$", weight: 3.0}
+          - {kind: commodity, weight: 2.0}
+        citation: {source: davis2013, pages: "39-41, 45-46"}
+      - id: V2
+        label: "verb of the dependent clause (seq. 4)"
+        category: verbal
+        optional: true
+        anchors:
+          - {regex: "^(U-NA(-RU)?|SE)-KA-", weight: 3.0}
+          - {regex: "(^|-)KA-NA(-|$)", weight: 2.5}
+        citation: {source: davis2013, pages: "41"}
+      - id: O2
+        label: "object of the dependent clause (seq. 5)"
+        category: nominal
+        optional: true
+        anchors:
+          - {regex: "^I-PI-", weight: 3.0}
+          - {regex: "^A-PA-DU-PA", weight: 2.5}
+          - {kind: commodity, weight: 2.0}
+        citation: {source: davis2013, pages: "41-42"}
+      - id: Mod
+        label: "modifier (seq. 6, follows the noun)"
+        category: adjectival
+        optional: true
+        anchors:
+          - {regex: "^SI-RU-", weight: 3.0}
+          - {regex: "^A-JA$", weight: 2.0}
+        citation: {source: davis2013, pages: "41-42"}
+    variants:
+      - {id: "VSO", order: [V, S, O, V2, O2, Mod], note: "standard order (TL Za 1, IO Za 2, KO Za 1 ...)", citation: {source: davis2013, pages: "38-41"}}
+      - {id: "V-I-S-O", order: [V, I, S, O, V2, O2, Mod], note: "indirect object between verb and subject (PK Za 11)", citation: {source: davis2013, pages: "42"}}
+      - {id: "V-S-I-O", order: [V, S, I, O, V2, O2, Mod], note: "KO Za 1 with i-da-a read as O after 'du-pu2-re'", citation: {source: davis2013, pages: "44-46"}}
+      - {id: "V-I-O-S", order: [V, I, O, S, V2, O2, Mod], note: "VOS variant (PK Za 12, PK Za 8)", citation: {source: davis2013, pages: "43"}}
+      - {id: "VOS", order: [V, O, S, V2, O2, Mod], note: "VOS (SY Za 1, IO Za 2, IO Za 11 with i-da- in second position)", citation: {source: davis2013, pages: "46"}}
+      - {id: "OVS", order: [O, I, V, S], note: "object fronted for emphasis (ZA Zb 3)", citation: {source: davis2013, pages: "47-49"}}

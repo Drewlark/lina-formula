@@ -1,0 +1,51 @@
+# Owens 1999 -- laryngeal for the ja-/a- alternation; -ti as IE 3pl.  Owens's own text was NOT
+# consulted: claims are cited as reported by Thomas 2020 (pages of Thomas's article).
+id: owens1999
+name: "Owens 1999 - laryngeal behind ja-/a- (as reported)"
+kind: published
+attribution:
+  authors: ["Owens, Gareth"]
+  year: 1999
+  work: "The Structure of the Minoan Language"
+  venue: "Journal of Indo-European Studies 27(1), 15-55"
+description: >
+  A laryngeal in Minoan could account for the ja-/a- alternation (pp. 24-25 as cited by
+  Thomas); Thomas takes the /h/ of the 'Keftiw' spell in the London Medical Papyrus (Appendix 2,
+  p. 21) as slender support. Also cited for the formal identity of -ti with the IE 3pl -nti.
+sources:
+  owens1999: {authors: ["Owens, Gareth"], year: 1999, work: "The Structure of the Minoan Language", venue: "JIES 27(1), 15-55"}
+  thomas2020: {authors: ["Thomas, Rose"], year: 2020, work: "Some reflections on morphology in the language of the Linear A libation formula", venue: "Kadmos 59(1/2)"}
+compatibility:
+  requires: []
+  extends: []
+  excludes: []
+
+pattern_tags:
+  - id: laryngeal_ja_a
+    regex: "^(J?A)-"
+    tag: "ja-/a- alternation: possible laryngeal"
+    gloss: "The ja-/a- alternation could indicate the presence of a laryngeal in the language (a glide/laryngeal onset optionally written)."
+    status: speculative
+    excludes:
+      - {claim: "duhoux1997:i_a_fuses_to_ja", reason: "Thomas offers the laryngeal and the prefix i- as different explanations of the same ja-/a- alternation (n. 5, p. 3); the tool does not co-assert them", basis: modelling_choice, citation: {source: thomas2020, pages: "3 n. 5"}}
+    citation: {source: owens1999, pages: "24-25", via: "Thomas 2020, pp. 3 n. 5, 21", page_status: cited_via}
+
+morphemes:
+  - id: sfx_ti_nti
+    form: "-ti (IE 3pl -nti?)"
+    position: suffix
+    category: verbal
+    spelling: ["TI"]
+    gloss: "-ti could in principle represent the Indo-European 3rd person plural ending -nti (coincidence of form is not evidence of IE affiliation)"
+    status: speculative
+    alt_group: ti_readings
+    testable: false
+    citation: {source: owens1999, pages: "unverified", via: "Thomas 2020, p. 12", page_status: cited_via, note: "Thomas writes '(Owens 1999)' after the -nti remark; Owens's page was not checked"}
+
+reminders:
+  - id: keftiu_h
+    text: "Thomas argues (Appendix 2, p. 21) that the 'Keftiw' spell 33 of the London Medical Papyrus contains a voiceless glottal fricative /h/, supporting Owens's laryngeal for ja-/a-; but the spells may not be in a language of Linear A (Steiner 1992, 197-198, cited p. 15)."
+    severity: info
+    scope: word
+    when: {word_regex: "^J?A-"}
+    citation: {source: thomas2020, pages: "15, 21"}

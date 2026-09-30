@@ -1,0 +1,378 @@
+# Thomas 2020 -- morphology of the libation formula (verbal + nominal).
+# Page numbers = the page numbers printed in the typeset article (pp. 1-23 of the PDF);
+# checked against the text layer, with page images viewed for pp. 3 and 16.
+id: thomas2020
+name: "Thomas 2020 - morphology of the libation formula"
+kind: published
+attribution:
+  authors: ["Thomas, Rose"]
+  year: 2020
+  work: "Some reflections on morphology in the language of the Linear A libation formula"
+  venue: "Kadmos 59(1/2)"
+  doi: "10.1515/kadmos-2020-0000"
+description: >
+  Starting from VSO order (Davis) and a complex polysynthetic verb, works through the logical
+  possibilities for the morphology of the formula and its variants. Verb: root i-*301 with
+  prefixes a/ja-, -ta-, -na-, -t- and suffixes -wa-/-u-, -ja, -si, -ti, -nu (and -e, -de-ka);
+  infix/prefix -ru-. Noun: plural -(V)na, -te/-ti 'from/of' (after Valério 2007), prefix i-
+  'to/in' (Duhoux 1997) discussed but rejected for ja-sa-sa-ra-me. Takes no position on the
+  language family (p. 2).
+sources:
+  thomas2020: {authors: ["Thomas, Rose"], year: 2020, work: "Some reflections on morphology in the language of the Linear A libation formula", venue: "Kadmos 59(1/2)"}
+compatibility:
+  requires: []
+  extends: [davis2013]     # Thomas proceeds from Davis's VSO assumption (Abstract, p. 1)
+  excludes: []
+
+claims:
+  - id: vso_assumption
+    statement: "The analysis assumes VSO order and a complex polysynthetic verb; if either premise is wrong the conclusions fall (pp. 1, 17)."
+    citation: {source: thomas2020, pages: "1, 17"}
+  - id: ja_form_not_i_prefix
+    statement: "There is no reason to suppose that ja-sa-sa-ra-me involves the prefix i- ('to') + a-sa-sa-ra-me: ja- and a- forms occupy the same slot, pa3-ni-wi has no i-, and no shift of role is visible; the two forms are likely variants of one direct-object word."
+    excludes:
+      - {claim: "duhoux1997:i_a_fuses_to_ja", reason: "Thomas argues against exactly this analysis of ja-/a- (pp. 3 n. 5, 5-7)", basis: author_stated, citation: {source: thomas2020, pages: "3 n. 5, 5-7"}}
+    citation: {source: thomas2020, pages: "3 n. 5, 5-7"}
+  - id: no_core_case_marking
+    statement: "No sign of case marking on core arguments (subjects, direct objects) in the libation formula: no ergative or accusative suffix or prefix."
+    citation: {source: thomas2020, pages: "9"}
+  - id: distribution_prefix_suffix
+    statement: "a-ta- occurs with the suffix(es) -wa-ja in all appearances except one (ZA Zb 3); ta-na- never does (in the available inscriptions; future discoveries may change this). No conclusion can be drawn for a-na-t- (rest of the inscription missing)."
+    citation: {source: thomas2020, pages: "15-16"}
+
+morphemes:
+  # ------------------------------------------------------------------ verbal
+  - id: root_i301
+    form: "i-*301"
+    position: root
+    category: verbal
+    spelling: ["^I", "*301"]
+    gloss: "verb root of sequence 1 (invariant -i-*301-); an independent word on nodule HT Wa 1022"
+    function: "Meaning not established by Thomas (Davis and Duhoux 1992 suggest 'give', reported p. 4). The i may be carried by the vowel of the preceding sign (a-na-ti-*301: a-na-t- + i-*301)."
+    status: proposed
+    examples: [{form: "a-ta-i-*301-wa-ja", where: "11 complete occurrences (p. 3)"}, {form: "ta-na-i-*301-ti", where: "PS Za 2"}, {form: "ja-ta-i-*301-u-ja", where: "AP Za 1"}]
+    citation: {source: thomas2020, pages: "3-4"}
+  - id: pfx_a_ja
+    form: "a/ja-"
+    position: prefix
+    category: verbal
+    spellings:
+      - {signs: ["A|JA"], context: [initial]}
+    gloss: "verbal prefix, function undetermined; alternation ja-/a- attested (Steele & Meissner 2017, 103); AP Za 1 has ja-"
+    function: "If a-ta- is read at- + -a-, then -a- is possibly a 3rd-person singular object marker prefixed somewhere before the root (tentative, p. 14). Also opens the likely verbs a-ma-wa-si, a-ka-nu-za-ti, a-re-ne-si (p. 17)."
+    status: tentative
+    testable: false
+    citation: {source: thomas2020, pages: "3, 14, 17"}
+  - id: pfx_ta
+    form: "-ta-"
+    position: prefix
+    category: verbal
+    spelling: ["TA"]
+    gloss: "verbal prefix, function undetermined (a-ta-, ja-ta-, initial ta- in ta-na-)"
+    function: "Sign boundaries need not be morpheme boundaries: a-ta- may be at- + -a-, ta-na- may be tan- + -a- (p. 14). a-ta- co-occurs with -wa-ja (p. 15)."
+    status: tentative
+    testable: false
+    citation: {source: thomas2020, pages: "3, 14-15"}
+  - id: pfx_na
+    form: "-na-"
+    position: prefix
+    category: verbal
+    spelling: ["NA"]
+    gloss: "verbal prefix, function undetermined (ta-na-, a-na-t-)"
+    function: "The prefix(es) ta-na- precede the verb on IO Za 6, PS Za 2 and PR Za 1 (subjects possibly plural), but a-ta- also occurs with two dedicants (PK Za 11), so plurality does not condition it (p. 14)."
+    status: tentative
+    testable: false
+    citation: {source: thomas2020, pages: "3, 14"}
+  - id: pfx_t
+    form: "-t-"
+    position: prefix
+    category: verbal
+    spelling: ["T*"]
+    gloss: "consonantal prefix in a-na-t-i-*301-wa-ja (IO Za 8): written by TI, whose vowel is the i of the root"
+    function: "Thomas lists <-t-> among the four possible prefixes (p. 3) and analyses <a-na-t-> as an-, -a-, -t- or an- + -at- (p. 14); the sign-internal split TI = t + i is implicit in this segmentation."
+    status: tentative
+    testable: false
+    citation: {source: thomas2020, pages: "3, 14", note: "the sign-internal split is the tool's rendering of her segmentation"}
+  - id: pfx_u_na
+    form: "u-na- (prefix chain)"
+    position: prefix
+    category: verbal
+    spelling: ["U", "NA"]
+    gloss: "if the root of u-na-ka-na-si is -ka-na-, then u-na- is a prefix (or prefixes)"
+    status: speculative
+    testable: false
+    citation: {source: thomas2020, pages: "14"}
+  - id: root_ka_na
+    form: "ka-na (root)"
+    position: root
+    category: verbal
+    spelling: ["KA", "NA"]
+    gloss: "possible root of u-na-ka-na-si: -ka-na- (with prefixes u-na-)"
+    status: speculative
+    after: [pfx_u_na, pfx_ru]
+    testable: false
+    citation: {source: thomas2020, pages: "11, 14"}
+  - id: root_u_na_ka_na
+    form: "u-na-ka-na (root)"
+    position: root
+    category: verbal
+    spelling: ["U", "NA", "KA", "NA"]
+    gloss: "possible root of the second verb (u-na-ka-na-si is given whole because it is not clear which part is the root); -ru- would then be an infix"
+    status: speculative
+    testable: false
+    citation: {source: thomas2020, pages: "11, 14"}
+  - id: root_ra_te
+    form: "ra-te"
+    position: root
+    category: verbal
+    spelling: ["RA", "TE"]
+    gloss: "verb root: ta-na-ra-te-u-ti-nu (IO Za 2) has exactly the prefixes and suffixes of ta-na-i-*301-u-ti-nu (IO Za 6), so if i-*301 is a verb, ra-te is also a verb"
+    status: proposed
+    citation: {source: thomas2020, pages: "16"}
+  - id: sfx_wa_u
+    form: "-wa-/-u-"
+    position: suffix
+    category: verbal
+    spelling: ["WA|U"]
+    gloss: "verbal suffix, function undetermined; wa/u alternation (Steele & Meissner 2017, 103; qe-ra2-u ~ qa-ra2-wa); unlikely to be an object-agreement marker (absent from PS Za 2 and ZA Zb 3)"
+    function: "-u-/-wa- and -nu are clearly distinct suffixes; -u- on IO Za 6 is 'strange' beside -wa- in the initial sequence (p. 16)."
+    status: tentative
+    testable: false
+    citation: {source: thomas2020, pages: "3, 14, 16"}
+  - id: sfx_ja
+    form: "-ja"
+    position: suffix
+    category: verbal
+    spelling: ["JA"]
+    gloss: "verbal suffix, function undetermined; alternation -ja ~ -e (a-ta-i-*301-wa-ja / -wa-e) may be significant"
+    function: "Slender evidence (London Medical Papyrus, 'Keftiw' spells) that -wa-ja or -ja marks a non-indicative (optative/hortative) mood: 'May X give an offering' (pp. 15-16). The final -ja of a-ta-i-*301-wa-ja may be the same suffix as -ja- in u-na-ru-ka-[..]-ja-si (PK Za 12) (p. 16)."
+    status: speculative
+    testable: false
+    citation: {source: thomas2020, pages: "3, 15-16"}
+  - id: sfx_si
+    form: "-si"
+    position: suffix
+    category: verbal
+    spelling: ["SI"]
+    gloss: "3rd person singular subject agreement (tentative): u-na-ka-na-si with a singular dedicant"
+    function: "Identical in form to IE primary 2sg/3sg endings, but that does not make the language IE (p. 12). Alternatives kept open: object agreement (p. 12); participle agreeing with the subject (p. 15)."
+    status: tentative
+    testable: false
+    examples: [{form: "u-na-ka-na-si", where: "PK Za 10, IO Za 2, KO Za 1 ..."}]
+    citation: {source: thomas2020, pages: "12-13, 15"}
+  - id: sfx_ti_verbal
+    form: "-ti"
+    position: suffix
+    category: verbal
+    spelling: ["TI"]
+    gloss: "3rd person plural subject agreement (tentative): u-na-ru-ka-na-ti on PK Za 11 (two dedicants); also PS Za 2 ta-na-i-*301-ti and IO Za 6 -u-ti-nu"
+    function: "Could in principle represent the IE 3pl ending -nti (Owens 1999); -ti can occur alone, so -u-ti-nu is not one morpheme (pp. 13, 16). May be object agreement instead (p. 12)."
+    status: tentative
+    testable: false
+    citation: {source: thomas2020, pages: "12-13, 16"}
+  - id: sfx_nu
+    form: "-nu"
+    position: suffix
+    category: verbal
+    spelling: ["NU"]
+    gloss: "verbal suffix, function undetermined (ta-na-i-*301-u-ti-nu); distinct from -u-"
+    status: tentative
+    testable: false
+    citation: {source: thomas2020, pages: "3, 16"}
+  - id: sfx_e_3pl
+    form: "-e"
+    position: suffix
+    category: verbal
+    spelling: ["E"]
+    gloss: "may show 3rd person plural subject agreement (a-ta-i-*301-wa-e, PK Za 11, two dedicants)"
+    status: speculative
+    alt_group: e_verbal
+    testable: false
+    citation: {source: thomas2020, pages: "12"}
+  - id: sfx_e_orth
+    form: "-e"
+    position: suffix
+    category: verbal
+    spelling: ["E"]
+    gloss: "possibly a mere orthographic variant of -ja (Thomas cites 'Davies (2013, 45)', i.e. Davis 2013, 43 in the printed pagination)"
+    status: tentative
+    alt_group: e_verbal
+    testable: false
+    citation: {source: thomas2020, pages: "6, 12 n. 28"}
+  - id: sfx_de_ka
+    form: "-de-ka"
+    position: suffix
+    category: verbal
+    spelling: ["DE", "KA"]
+    gloss: "a-ta-i-*301-de-ka (ZA Zb 3): 'cannot be further analyzed'"
+    status: observation
+    testable: false
+    citation: {source: thomas2020, pages: "3, 16"}
+  - id: infix_ru
+    form: "-ru-"
+    position: infix
+    category: verbal
+    spelling: ["RU"]
+    gloss: "infix (if the root is u-na-ka-na-) in u-na-ru-ka-na-ti / u-na-ru-ka-[..]-ja-si: possibly a 3rd person plural DIRECT-OBJECT agreement marker"
+    function: "Present on PK Za 11 and 12 (plural and singular dedicants), so not a discontinuous plural marker with -ti; only the plural object i-pi-na-mi-na on PK Za 11 could condition it. Untestable elsewhere (pp. 13-14)."
+    status: speculative
+    testable: false
+    citation: {source: thomas2020, pages: "12-14"}
+  - id: pfx_ru
+    form: "-ru- (prefix)"
+    position: prefix
+    category: verbal
+    spelling: ["RU"]
+    gloss: "prefix, if the root is -ka-na- (with u-na- as further prefix or prefixes)"
+    status: speculative
+    after: [pfx_u_na]
+    testable: false
+    citation: {source: thomas2020, pages: "14"}
+  # ------------------------------------------------------------------ nominal
+  - id: pl_Vna
+    form: "-(V)na"
+    position: suffix
+    category: nominal
+    spelling: ["NA"]
+    stem_vowel_alternation: true
+    gloss: "plural: i-pi-na-ma (sg) / i-pi-na-mi-na (pl); ja-sa-sa-ra-me (sg) / ja-sa-sa-ra-ma-na (pl); ku-pa3-na-tu + -na + -te. The vowel V before -na varies and its conditioning is unknown."
+    function: "Hypothesis only: plurality is the nominal inflection most likely to be marked. Might be a dual (two dedicants on PK Za 11, n. 21). Case endings follow plurals (Greenberg Universal 39), which supports -na before -te."
+    status: tentative
+    examples: [{form: "i-pi-na-mi-na", where: "PK Za 10, PK Za 11"}, {form: "ja-sa-sa-ra-ma-na", where: "KN Za 10"}]
+    citation: {source: thomas2020, pages: "10-11"}
+  - id: sfx_te_ti_from
+    form: "-te/-ti"
+    position: suffix
+    category: nominal
+    spelling: ["TE|TI"]
+    gloss: "'from/of' (case ending, not a postposition): likely, after Valério 2007, 11; also i-ku-pa3-na-tu-na-te (AP Za 2)"
+    function: "Must be a case ending because VSO languages are prepositional (Greenberg Universal 3). The co-occurrence with prefix i- 'to' in i-ku-pa3-na-tu-na-te is paradoxical (p. 11 n. 26)."
+    status: proposed
+    citation: {source: thomas2020, pages: "5, 10-11", via: "Valério 2007, 11", page_status: cited_via}
+  - id: sfx_ni
+    form: "-ni"
+    position: suffix
+    category: nominal
+    spelling: ["NI"]
+    gloss: "on i-ti-ti-ku-ni (HT 96a.1-2): perhaps a variant of -te/-ti; 'not enough information'"
+    status: speculative
+    testable: false
+    citation: {source: thomas2020, pages: "11"}
+  - id: sfx_e_dative
+    form: "-e (dative?)"
+    position: suffix
+    category: nominal
+    spelling: ["^E"]
+    word_regex: "^(DI-DI-KA-SE|A-SA-MU-NE|A-SE)$|(^|-)DU-(PU2|\\*314)-RE$"
+    gloss: "possible 'dative' case ending: the three words of ZA Zb 3 line 1 (di-di-ka-se, a-sa-mu-ne, a-se) end in -e, which strongly suggests agreement, as does (j)a-di-ki-te-te-du-pu2-re"
+    function: "Prefix i- 'to' may be absent because it means allative 'movement towards', not dative (p. 9)."
+    status: speculative
+    testable: false
+    citation: {source: thomas2020, pages: "7, 9, 11"}
+
+lexemes:
+  - id: jasasarame_noun
+    form: "(j)a-sa-sa-ra-me"
+    spellings: [["(J)A", "SA", "SA", "RA", "ME"], ["(J)A", "SA", "SA", "RA", "MA", "NA"]]
+    category: nominal
+    gloss: "noun (phrase), direct object: something like 'offering' or 'dedication'; ja- and a- are variants of one word; -ma-na possibly its plural (KN Za 10)"
+    function: "Earlier readings as a deity name ('to a-sa-sa-ra-me'; Palmer 1958, Platon 1958) have been questioned (Pope 1961) (p. 5). It could still be an indirect object (p. 5)."
+    status: proposed
+    citation: {source: thomas2020, pages: "3-7, 10"}
+  - id: ipinama_head_noun
+    form: "i-pi-na-ma / i-pi-na-mi-na"
+    spellings: [["I", "PI", "NA", "MA"], ["I", "PI", "NA", "MI", "NA"]]
+    category: nominal
+    gloss: "head noun of the direct object of the dependent clause; -mi-na its plural (PK Za 10, PK Za 11); the slot can be filled by OLE (SY Za 2)"
+    status: proposed
+    citation: {source: thomas2020, pages: "7, 10"}
+  - id: sirute_adjective
+    form: "si-ru-te"
+    spellings: [["SI", "RU", "TE"]]
+    category: adjectival
+    gloss: "adjective or other modifier following i-pi-na-ma"
+    status: proposed
+    citation: {source: thomas2020, pages: "7"}
+  - id: unakanasi_verb
+    form: "u-na-ka-na-si"
+    spellings: [["U", "NA", "KA", "NA", "SI"], ["U", "NA", "RU", "KA", "NA", "TI"]]
+    category: verbal
+    gloss: "second verb of the formula: a participle of some kind (if the last three sequences are a non-finite clause) or a finite verb"
+    status: tentative
+    citation: {source: thomas2020, pages: "7, 11-13"}
+  - id: tanasute_verb
+    form: "ta-na-su-te-[..]-ke"
+    spellings: [["TA", "NA", "SU", "TE"]]
+    category: verbal
+    gloss: "initial sequence of PR Za 1: 'very probably' a verb (prefix(es) ta-na-)"
+    status: tentative
+    citation: {source: thomas2020, pages: "16"}
+  - id: amawasi_verb
+    form: "a-ma-wa-si"
+    spellings: [["A", "MA", "WA", "SI"]]
+    category: verbal
+    gloss: "initial sequence on CR(?) Zf 1: likely a verb (position and suffix -si)"
+    status: tentative
+    citation: {source: thomas2020, pages: "16-17"}
+  - id: akanuzati_verb
+    form: "a-ka-nu-za-ti"
+    spellings: [["A", "KA", "NU", "ZA", "TI"]]
+    category: verbal
+    gloss: "initial sequence on KN Zc 7 (garbled formula): possibly a verb (position and ending -ti)"
+    status: tentative
+    citation: {source: thomas2020, pages: "17"}
+  - id: arenesi_verb
+    form: "a-re-ne-si"
+    spellings: [["A", "RE", "NE", "SI"]]
+    category: verbal
+    gloss: "first four signs of the gold ring KN Zf 13 (no word dividers): may be a verb"
+    status: tentative
+    citation: {source: thomas2020, pages: "17"}
+  - id: kupanatu_noun
+    form: "ku-pa3-na-tu"
+    spellings: [["KU", "PA3", "NA", "TU"], ["KU", "PA3", "NA", "TU", "NA", "TE"]]
+    category: nominal
+    gloss: "attested as a name (HT 47a.1-2, HT 119.3), but could also be a common noun; on AP Za 2 (i-)ku-pa3-na-tu + -na + -te: inflectional variant with plural and 'from/of'"
+    status: tentative
+    citation: {source: thomas2020, pages: "10-11"}
+  - id: titiku_word
+    form: "ti-ti-ku"
+    spellings: [["TI", "TI", "KU"]]
+    category: nominal
+    gloss: "on ZA Zb 3 a noun, or adjective (cf. si-ru-te), or a title/occupation; heading of HT 35.1; with prefix i- and suffix -ni on HT 96a"
+    status: speculative
+    citation: {source: thomas2020, pages: "8"}
+  - id: dupure_title
+    form: "du-pu2-re / du-*314-re"
+    spellings: [["DU", "PU2", "RE"], ["DU", "*314", "RE"]]
+    category: nominal
+    gloss: "does not appear to be a name but a common noun, perhaps a title ('master/lord'), and an indirect object"
+    status: tentative
+    citation: {source: thomas2020, pages: "8"}
+  - id: pa3niwi_object
+    form: "pa3-ni-wi"
+    spellings: [["PA3", "NI", "WI"]]
+    category: nominal
+    gloss: "occupies the slot of (j)a-sa-sa-ra-me on SY Za 4 (object variant)"
+    status: observation
+    citation: {source: thomas2020, pages: "3, 6"}
+
+reminders:
+  - id: glide_alternations
+    text: "The alternations ja-/a- and wa-/u- are known to occur in Linear A (Steele & Meissner 2017, 103): ja-/a- and -wa-/-u- in the verb may be the same affix; do not treat them as different morphemes without independent evidence. Examples: qe-ra2-u (HT 1; HT 95a/b) ~ qa-ra2-wa (HT 86a)."
+    severity: info
+    scope: word
+    when: {word_regex: "^(J?A)-|(^|-)(WA|U)(-|$)|(^|-)JA$"}
+    citation: {source: thomas2020, pages: "3 and n. 5"}
+  - id: boundaries_not_on_signs
+    text: "Sign boundaries need not be morpheme boundaries: a two-sign sequence such as a-ta- may consist of one morpheme, or split at-/-a-; ta-na- may be tan-/-a-; a-na-t- may be an-/-at- or an-/-a-/-t-."
+    severity: info
+    scope: word
+    when: {word_regex: "^(A-TA|TA-NA|J?A-NA-TI)-"}
+    citation: {source: thomas2020, pages: "14"}
+  - id: oliv_re_ambiguity
+    text: "On SY Za 2 the sign read OLIV resembles the syllabogram RE; if it is RE the dedicant's name is ja-su-ma-tu-re and the object slot is empty (Davis reads OLIV)."
+    severity: warn
+    scope: word
+    when: {word_regex: "^JA-SU-MA-TU$"}
+    citation: {source: thomas2020, pages: "4 n. 7"}

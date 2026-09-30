@@ -1,0 +1,112 @@
+# TEMPLATE for a new system.  Copy this directory to systems/published/<id>/ (published scholarship
+# only, with full citations) or systems/private/<group>/<id>/ (local, gitignored), then run
+#     lina systems check
+# See README.md, "Writing a system", for every field.
+id: my_system                      # [a-z][a-z0-9_]* ; unique
+name: "Author Year - one-line description"
+kind: published                    # published | private
+attribution:
+  authors: ["Surname, Given"]
+  year: 2020
+  work: "Title of the work"
+  venue: "Journal / volume"
+  doi: "10.xxxx/xxxxx"             # optional
+description: >
+  What this system encodes, in a few lines.
+
+sources:                           # bibliography keys used by citations below
+  my_work: {authors: ["Surname, Given"], year: 2020, work: "Title", venue: "Journal 1(1)"}
+
+compatibility:
+  requires: []                     # systems that must be enabled (auto-enabled by the analyzer)
+  extends: [davis2013]             # systems this builds on (soft dependency: a notice if absent)
+  excludes:
+    # system level, scope omitted: the two systems are NEVER analysed in the same branch
+    # - {system: other_system, reason: "why", basis: author_stated, citation: {source: my_work, pages: "12"}}
+    # scope: candidate -> the systems can be enabled together but their readings of one word are never merged
+    # - {scope: candidate, system: other_system, reason: "different segmentation frame", basis: modelling_choice, citation: {source: my_work, pages: "12"}}
+    []
+
+conventions:
+  logograms: []                    # extra commodity/logogram names, e.g. [HORD]
+  equivalences:                    # respellings / sign values applied to every enabled system's spellings
+    - id: example_respelling
+      a: ["ME"]                    # ME  ...
+      b: ["MA", "I"]               # ... is how /mai/ may be written (direction b->a: MA-I may surface as ME)
+      direction: "b->a"            # both | a->b | b->a
+      context: [final]             # optional: initial | final | not_initial | not_final | initial_only
+      kind: respelling             # respelling | sign_value | carried
+      citation: {source: my_work, pages: "13"}
+
+claims:                            # named propositions that can be excluded/required by others
+  - id: some_claim
+    statement: "A proposition the author argues for."
+    citation: {source: my_work, pages: "14"}
+
+morphemes:
+  - id: sfx_example
+    form: "-ti"
+    position: suffix               # prefix | suffix | infix | root | stem | enclitic | proclitic
+    category: verbal               # verbal | nominal | adjectival | particle | any
+    spelling: ["TI"]               # one spelling; use `spellings:` for several
+    # spelling atoms:  TA  exact sign | WA|U alternatives | (J)A optional glide | T* consonant only,
+    #                  its vowel is donated to the next morpheme | ^I the vowel I (sign I or a donated vowel)
+    #                  | . any sign;   {signs: [...], context: [initial]} adds a position context
+    gloss: "3rd person plural subject agreement"
+    function: "optional longer description, alternatives kept open"
+    status: proposed               # established | well_supported | proposed | tentative | observation | contested | speculative | retreated | withdrawn
+    examples: [{form: "u-na-ru-ka-na-ti", where: "PK Za 11"}]
+    # optional constraints: stem_regex / word_regex (on the hyphenated upper-case key), after: [entry ids],
+    # alt_group: <name> (same-author alternatives for one form: never co-asserted), testable: false
+    # (no bare-stem corpus test possible), stem_vowel_alternation: true, excludes: [...], requires: [...]
+    citation: {source: my_work, pages: "12-13"}   # pages omitted -> recorded as `page: unverified`
+    # second-hand: citation: {source: my_work, pages: "5", via: "Other 2019, p. 3", page_status: cited_via}
+
+lexemes:
+  - id: word_example
+    form: "ja-sa-sa-ra-me"
+    spellings: [["(J)A", "SA", "SA", "RA", "ME"]]
+    category: nominal
+    gloss: "meaning proposed for the whole word"
+    atomic: false                  # true = 'this word is ONE lexeme': excludes any segmentation that cuts it
+    status: tentative
+    citation: {source: my_work, pages: "15"}
+
+slot_templates:
+  - id: my_frame
+    name: "My frame"
+    # extends: "davis2013:libation_formula"   # + insert: [{after: Mod, slot: {...}}]
+    citation: {source: my_work, pages: "16"}
+    slots:
+      - id: V
+        label: "verb"
+        category: verbal
+        optional: true
+        # repeatable: true ; accepts_unknown: true (a word without any anchor may fill it by position)
+        anchors:
+          - {regex: "(^|-)(I|TI)-\\*301(-|$)", weight: 3.0}   # regex on the hyphenated key
+          # - {lexeme: "davis2013:jasasarame_offering", weight: 3.0}
+          # - {kind: commodity, weight: 2.0}                    # logogram + numeral phrase
+        citation: {source: my_work, pages: "16"}
+    variants:
+      - {id: V-only, order: [V], note: "toy", citation: {source: my_work, pages: "16"}}
+
+pattern_tags:                      # word-level observations by regex
+  - id: example_tag
+    regex: "-ZA$"
+    tag: "ends in -ZA"
+    gloss: "what the author says about it"
+    citation: {source: my_work, pages: "17"}
+
+reminders:                         # cautions that fire on matching input
+  - id: example_reminder
+    text: "Do not forget X."
+    severity: info                 # info | warn
+    scope: word                    # word | text
+    when: {word_regex: "^J?A-"}    # also: sign_in: [...], has_lacuna, slot_in: [O], candidate_claim: <claim>, doc_in: [IOZa2], always: true
+    citation: {source: my_work, pages: "18"}
+
+# Optional: put a hooks.py next to this file with any of
+#   on_word(ctx, token, info) -> [ {tag, gloss, citation:{...}} ]
+#   reminders(ctx, tokens, infos) -> [ {id, text, severity, citation:{...}} ]
+# ctx has .doc_id, .corpus (may be None), .systems, .doc
